@@ -6,11 +6,11 @@
 
 ## Collaborators
 
-[Ryabov Konstantin](https://github.com/Xacor)
+[Ryabov Konstantin](https://github.com/Deezy102/GroupProject_Chat/wiki/Ryabov-Konstantin)
 
-[Letov Grigoriy](https://github.com/TrttiTrttu)
+[Letov Grigoriy](https://github.com/Deezy102/GroupProject_Chat/wiki/Letov-Grigoriy)
 
-[Nikolaev Vladislav](https://github.com/Deezy102)
+[Nikolaev Vladislav](https://github.com/Deezy102/GroupProject_Chat/wiki/Nikolaev-Vladislav)
 
 ## Documentation
 
