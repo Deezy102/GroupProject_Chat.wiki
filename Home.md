@@ -15,7 +15,7 @@ It is a simple desktop communication application. It allows you to create group 
 
 ## Documentation (this section will be updated regularly)
 
-Structure of repository
+[Structure of repository] (https://github.com/Deezy102/GroupProject_Chat/wiki/Structure-of-repository)
 
 Class diagram
 
