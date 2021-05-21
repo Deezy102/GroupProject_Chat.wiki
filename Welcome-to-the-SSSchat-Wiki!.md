@@ -1,5 +1,5 @@
 ## What is it about?
-It is a simple desktop communication application. It allows you to create group chats, send text messages, create and assign users roles with different privileges, create encrypted chats for secure messaging.
+It is a simple desktop communication application. It allows you to create encrypted private or group chats for secure messaging, add different people to "Contacts".
 
 ## Collaborators
 
