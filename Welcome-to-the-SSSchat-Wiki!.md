@@ -1,7 +1,3 @@
-# Welcome to the SSSchat Wiki!
-***
-
-
 ## What is it about?
 It is a simple desktop communication application. It allows you to create group chats, send text messages, create and assign users roles with different privileges, create encrypted chats for secure messaging.
 
