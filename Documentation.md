@@ -1,1 +1,1 @@
-Описание классов и функций
+[Описание классов и функций] (https://drive.google.com/drive/folders/1lNmjGQeYSHHApgNIiggy5QPt51xP_5tg)
